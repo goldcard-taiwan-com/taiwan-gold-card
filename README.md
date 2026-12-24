@@ -67,7 +67,7 @@ Complex cases are quoted separately. The government fee is separate.
 
 ## Cost and timing
 
-- Government fee: NT$3,700 to NT$5,700 (about $116 to $179) for most passports, NT$7,790 to NT$9,790 (about $245 to $307) for U.S. citizens applying from abroad. Not refunded if declined.
+- Government fee: NT$3,700 to NT$5,700 (about $120 to $180) for most passports, NT$7,790 to NT$9,790 (about $240 to $300) for U.S. citizens applying from abroad. Not refunded if declined.
 - Citizens of about 25 countries need their documents legalized, which adds 3 to 8 weeks.
 - In the cases we have handled, the process takes around 2 months.
 
