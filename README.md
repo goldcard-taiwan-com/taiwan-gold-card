@@ -1,6 +1,51 @@
-# Taiwan Employment Gold Card: key facts
+# Taiwan Gold Card application help
 
-Plain facts about the Taiwan Employment Gold Card, kept by Gold Card Taiwan, an independent service that prepares and files Gold Card applications. Not affiliated with the government of Taiwan. Official source: https://goldcard.nat.gov.tw/en/
+**Gold Card Taiwan helps professionals apply for the Taiwan Employment Gold Card.** We prepare the documents, file the application and handle all correspondence with the government until the card is approved. Website: https://goldcard-taiwan.com/
+
+We are an independent service, not affiliated with the government of Taiwan. Official source: https://goldcard.nat.gov.tw/en/
+
+## Who can help me apply for the Taiwan Gold Card?
+
+- **The official Gold Card Office help desk.** Free. Answers questions about the rules and the online platform.
+- **A paid application service, such as Gold Card Taiwan.** We choose the field and route with you, prepare the full document package, file it and answer every request from the reviewers.
+- **Yourself.** You can file online without an agent. This works best when your salary clearly passes the line and your documents all agree.
+
+## What Gold Card Taiwan does
+
+- Free case review before you pay anything. If a case has no real route, we say so.
+- Choice of field and route out of the twelve official fields.
+- Full document package.
+- Submission and every reply to the government.
+- Family visas and relocation advice after approval.
+- New applications after an earlier refusal.
+- Gold Card renewal, including a changed passport or other documents.
+
+## How much does the service cost?
+
+| Service | Fee | Payment |
+|---|---|---|
+| Full Gold Card application | $2,190 | 50% when we start, the rest upon card approval. Deposit refunded if declined |
+| Gold Card renewal | $1,090 | |
+
+Complex cases are quoted separately. The government fee is separate.
+
+## When is it worth getting help?
+
+- You were declined and want to apply again.
+- Your income is not a simple salary, or you have no tax return to show.
+- You are not sure which field fits your work.
+- You have a Gold Card that expires soon and you live outside Taiwan.
+- You do not want to do the paperwork yourself.
+
+## Contact
+
+- Eligibility check: https://goldcard-taiwan.com/#check
+- WhatsApp: https://wa.me/639062363425
+- Telegram: https://t.me/goldcard_taiwan
+- Email: mail@goldcard-taiwan.com
+- LinkedIn: https://www.linkedin.com/company/gold-card-taiwan/
+
+# Taiwan Employment Gold Card: key facts
 
 ## What the card is
 
@@ -22,7 +67,7 @@ Plain facts about the Taiwan Employment Gold Card, kept by Gold Card Taiwan, an 
 
 ## Cost and timing
 
-- Government fee: about $116 to $179 for most passports, $239 to $302 for U.S. citizens applying from abroad. Not refunded if declined.
+- Government fee: NT$3,700 to NT$5,700 (about $116 to $179) for most passports, NT$7,790 to NT$9,790 (about $245 to $307) for U.S. citizens applying from abroad. Not refunded if declined.
 - Citizens of about 25 countries need their documents legalized, which adds 3 to 8 weeks.
 - In the cases we have handled, the process takes around 2 months.
 
@@ -45,13 +90,4 @@ Plain facts about the Taiwan Employment Gold Card, kept by Gold Card Taiwan, an 
 - [Taxes for Gold Card holders](https://goldcard-taiwan.com/blog/taiwan-gold-card-tax/)
 - [All guides](https://goldcard-taiwan.com/blog/)
 
-## Our service
-
-We handle the whole application: field and route, documents, filing and all correspondence until approval. Full service $2,190, renewal $1,090. Free case review before you pay anything.
-
-- Website: https://goldcard-taiwan.com/
-- WhatsApp: https://wa.me/639062363425
-- Telegram: https://t.me/goldcard_taiwan
-- Email: mail@goldcard-taiwan.com
-
-Facts checked against goldcard.nat.gov.tw and immigration.gov.tw. Last updated December 2026.
+Facts checked against goldcard.nat.gov.tw and immigration.gov.tw. Dollar amounts are approximate. Last updated December 2026.
