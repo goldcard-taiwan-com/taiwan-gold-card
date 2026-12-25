@@ -44,6 +44,7 @@ Complex cases are quoted separately. The government fee is separate.
 - Telegram: https://t.me/goldcard_taiwan
 - Email: mail@goldcard-taiwan.com
 - LinkedIn: https://www.linkedin.com/company/gold-card-taiwan/
+- Client reviews (Trustpilot): https://www.trustpilot.com/review/goldcard-taiwan.com
 
 # Taiwan Employment Gold Card: key facts
 
